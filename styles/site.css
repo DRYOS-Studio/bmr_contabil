@@ -66,7 +66,11 @@ img { max-width: 100% }
 .bg-support { background: var(--surface-support) }
 .bg-inverse { background: var(--surface-inverse); color: var(--text-on-inverse) }
 
-/* duas colunas: rótulo da seção (esq.) + conteúdo (dir.) */
+/* rótulo da seção acima do conteúdo — mesmo padrão das seções 03 e 10.
+   O conteúdo começa na margem esquerda e usa a largura inteira do container. */
+.sec-head > .slabel { margin-bottom: 18px }
+
+/* duas colunas — só onde as duas colunas carregam conteúdo real (09 · Quem somos) */
 .split { display: grid; grid-template-columns: .32fr .68fr; gap: 64px }
 .split-half { display: grid; grid-template-columns: 1fr 1fr; gap: 64px }
 
@@ -91,7 +95,7 @@ img { max-width: 100% }
 
 .h-hero { font-size: clamp(38px, 6.2vw, 92px); line-height: 1.02; max-width: 14ch; text-wrap: balance }
 .h-2    { font-size: clamp(28px, 3.4vw, 46px); line-height: 1.15; max-width: 18ch; text-wrap: balance }
-.h-3    { font-size: clamp(26px, 2.8vw, 36px); line-height: 1.2;  max-width: 26ch; text-wrap: balance }
+.h-3    { font-size: clamp(26px, 2.8vw, 36px); line-height: 1.2;  max-width: 32ch; text-wrap: balance }
 
 .lead { font-size: 17px; line-height: var(--leading-normal); max-width: 52ch; text-wrap: pretty }
 .body { font-size: 16px; line-height: var(--leading-normal); text-wrap: pretty }
@@ -289,9 +293,10 @@ img { max-width: 100% }
 .pillars > div:last-child { padding-right: 0; border-right: 0 }
 .pillars p { font-family: var(--font-display); font-size: 22px; margin-top: 12px }
 
+.rows { max-width: 900px }
 .rows > div {
   display: grid;
-  grid-template-columns: 220px 1fr;
+  grid-template-columns: 260px 1fr;
   gap: 26px;
   padding: 26px 0;
   border-top: 1px solid var(--border-default);
@@ -303,7 +308,7 @@ img { max-width: 100% }
 /* --- FAQ (nativo, sem JS) ------------------------------------------------ */
 
 .faq-list > details { border-top: 1px solid var(--border-default) }
-.faq-list { border-bottom: 1px solid var(--border-default) }
+.faq-list { border-bottom: 1px solid var(--border-default); max-width: 900px }
 
 .faq-list summary {
   list-style: none;
@@ -330,7 +335,7 @@ img { max-width: 100% }
   font-size: 15px;
   line-height: var(--leading-normal);
   padding: 0 0 26px;
-  max-width: 60ch;
+  max-width: 72ch;
   text-wrap: pretty;
 }
 
