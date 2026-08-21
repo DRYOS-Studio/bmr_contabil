@@ -1,0 +1,30 @@
+:root{
+--font-display:'Gilda Display',Georgia,serif;
+--font-serif:'Libre Baskerville',Georgia,serif;
+--font-sans:'Poppins',system-ui,sans-serif;
+
+--text-display:clamp(38px,4vw,64px);
+--text-h1:38px;
+--text-h2:28px;
+--text-h3:20px;
+--text-lead:17px;
+--text-body-size:15px;
+--text-sm:13px;
+--text-xs:11px;
+--text-label:10px;
+
+--leading-tight:1.15;
+--leading-snug:1.35;
+--leading-normal:1.7;
+
+--weight-regular:400;
+--weight-medium:500;
+--weight-semibold:600;
+--weight-bold:700;
+
+/* descritor da marca: Poppins Medium, caixa alta, tracking .22em */
+--tracking-descritor:.22em;
+--tracking-label:.2em;
+--tracking-heading:.1em;
+--tracking-none:0;
+}

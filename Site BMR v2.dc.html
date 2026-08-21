@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="_ds/bmr-contabilidade-design-system-13c107ad-262c-4315-9817-529e33523dbd/tokens/fonts.css">
+<link rel="stylesheet" href="_ds/bmr-contabilidade-design-system-13c107ad-262c-4315-9817-529e33523dbd/tokens/colors.css">
+<link rel="stylesheet" href="_ds/bmr-contabilidade-design-system-13c107ad-262c-4315-9817-529e33523dbd/tokens/typography.css">
+<link rel="stylesheet" href="_ds/bmr-contabilidade-design-system-13c107ad-262c-4315-9817-529e33523dbd/tokens/spacing.css">
+<link rel="stylesheet" href="_ds/bmr-contabilidade-design-system-13c107ad-262c-4315-9817-529e33523dbd/tokens/elevation.css">
+<link rel="stylesheet" href="_ds/bmr-contabilidade-design-system-13c107ad-262c-4315-9817-529e33523dbd/styles.css">
+<script src="_ds/bmr-contabilidade-design-system-13c107ad-262c-4315-9817-529e33523dbd/_ds_bundle.js"></script>
+<style>
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--surface-page);color:var(--text-body);font-family:var(--font-sans)}
+a{color:var(--bmr-azul-institucional);text-decoration:none;transition:color 180ms cubic-bezier(.4,0,.2,1)}
+a:hover{color:#182F78}
+p,h1,h2,h3{margin:0}
+@keyframes fadeUp{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+</style>
+</helmet>
+
+<div style="background:var(--surface-page)">
+
+  <header style="position:sticky;top:0;z-index:20;background:var(--surface-page);border-bottom:1px solid var(--border-default)">
+    <div style="max-width:1120px;margin:0 auto;padding:14px 28px;display:flex;align-items:center;justify-content:space-between;gap:32px">
+      <x-import component-from-global-scope="BMRContabilidadeDesignSystem_13c107.Logo" lockup="horizontal" color="azul" height="30px" hint-size="160px,30px"></x-import>
+      <nav style="display:flex;align-items:center;gap:26px">
+        <a href="#segmentos" style="font-size:13px;color:var(--text-body)">Segmentos</a>
+        <a href="#bagagem" style="font-size:13px;color:var(--text-body)">Bagagem</a>
+        <a href="#migracao" style="font-size:13px;color:var(--text-body)">Migração</a>
+        <a href="#faq" style="font-size:13px;color:var(--text-body)">Perguntas</a>
+        <x-import component-from-global-scope="BMRContabilidadeDesignSystem_13c107.Button" href="#contato" size="sm" hint-size="auto,34px">Fale com a BMR</x-import>
+      </nav>
+    </div>
+  </header>
+
+  <section style="border-bottom:1px solid var(--border-default);overflow:hidden">
+    <div style="max-width:1120px;margin:0 auto;padding:110px 28px 0;position:relative">
+      <div style="position:absolute;right:-40px;top:64px;width:380px;opacity:.06;pointer-events:none">
+        <x-import component-from-global-scope="BMRContabilidadeDesignSystem_13c107.Logo" lockup="simbolo" color="azul" height="380px" hint-size="380px,380px"></x-import>
+      </div>
+      <div style="animation:fadeUp 280ms cubic-bezier(.4,0,.2,1) both">
+        <div style="font-weight:500;font-size:11px;text-transform:uppercase;letter-spacing:var(--tracking-descritor);color:var(--bmr-azul-institucional);margin-bottom:28px">Digital · Ágil · Humana</div>
+        <h1 style="font-family:var(--font-display);font-weight:400;font-size:clamp(48px,6.2vw,92px);line-height:1.02;color:var(--text-heading);max-width:14ch;text-wrap:balance">Contabilidade que entende prestador de serviço.</h1>
+      </div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:end;margin-top:56px;padding-bottom:72px;animation:fadeUp 280ms cubic-bezier(.4,0,.2,1) 120ms both">
+        <p style="font-size:17px;line-height:var(--leading-normal);max-width:52ch;text-wrap:pretty">A BMR une rigor técnico de auditoria e perícia contábil a um atendimento 100% digital, ágil e humano — para empresas prestadoras de serviços tomarem decisões com segurança, não só “estar em dia” com o Fisco.</p>
+        <div style="display:flex;gap:12px;justify-content:flex-end">
+          <x-import component-from-global-scope="BMRContabilidadeDesignSystem_13c107.Button" href="{{ whatsappHref }}" size="lg" hint-size="auto,46px">Falar no WhatsApp</x-import>
+          <x-import component-from-global-scope="BMRContabilidadeDesignSystem_13c107.Button" href="#segmentos" size="lg" variant="secondary" hint-size="auto,46px">Ver segmentos</x-import>
+        </div>
+      </div>
+    </div>
+    <div style="border-top:1px solid var(--border-default);background:var(--surface-support)">
+      <div style="max-width:1120px;margin:0 auto;padding:22px 28px;display:grid;grid-template-columns:repeat(3,1fr);gap:16px;font-size:13px">
+        <div style="display:flex;gap:10px;align-items:baseline"><span style="font-family:var(--font-display);font-size:22px;color:var(--text-heading)">17+</span><span style="color:var(--text-caption)">anos de experiência na base</span></div>
+        <div style="display:flex;gap:10px;align-items:baseline"><span style="font-family:var(--font-display);font-size:22px;color:var(--text-heading)">100%</span><span style="color:var(--text-caption)">digital, atendimento em todo o Brasil</span></div>
+        <div style="display:flex;gap:10px;align-items:baseline"><span style="font-family:var(--font-display);font-size:22px;color:var(--text-heading)">Big Four</span><span style="color:var(--text-caption)">auditoria, multinacional e perícia</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section style="max-width:1120px;margin:0 auto;padding:96px 28px 0">
+    <div style="display:grid;grid-template-columns:.32fr .68fr;gap:64px">
+      <x-import component-from-global-scope="BMRContabilidadeDesignSystem_13c107.SectionLabel" hint-size="auto,14px">01 · Por que a BMR</x-import>
+      <p style="font-family:var(--font-serif);font-size:clamp(22px,2.4vw,30px);line-height:1.5;color:var(--text-heading);max-width:30ch;text-wrap:pretty">A maioria dos escritórios trata empresas de comércio, indústria e serviço da mesma forma. Nós não.</p>
+    </div>
+  </section>
+
+  <section id="segmentos" style="max-width:1120px;margin:0 auto;padding:64px 28px 96px">
+    <div style="display:grid;grid-template-columns:.32fr .68fr;gap:64px;margin-bottom:40px">
+      <x-import component-from-global-scope="BMRContabilidadeDesignSystem_13c107.SectionLabel" hint-size="auto,14px">02 · Segmentos</x-import>
+      <p style="font-size:16px;line-height:var(--leading-normal);max-width:60ch;text-wrap:pretty">A BMR Contabilidade nasceu focada em empresas prestadoras de serviços — porque esse tipo de operação tem particularidades tributárias que exigem olhar especializado.</p>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px">
+      <sc-for list="{{ segmentos }}" as="seg" hint-placeholder-count="5">
+        <div style="background:var(--surface-card);border:1px solid var(--border-default);border-radius:var(--radius-md);padding:26px;display:flex;flex-direction:column;gap:14px;transition:border-color 180ms cubic-bezier(.4,0,.2,1)" style-hover="border-color:var(--bmr-azul-institucional)">
+          <div style="font-size:11px;font-weight:600;letter-spacing:var(--tracking-label);text-transform:uppercase;color:var(--text-caption)">{{ seg.num }}</div>
+          <h3 style="font-family:var(--font-display);font-weight:400;font-size:24px;color:var(--text-heading)">{{ seg.nome }}</h3>
+          <p style="font-size:14px;line-height:var(--leading-normal);text-wrap:pretty">{{ seg.dor }}</p>
+        </div>
+      </sc-for>
+      <div style="background:var(--surface-support);border:1px solid transparent;border-radius:var(--radius-md);padding:26px;display:flex;flex-direction:column;gap:14px;justify-content:space-between">
+        <p style="font-size:14px;line-height:var(--leading-normal);text-wrap:pretty">Nosso foco são empresas prestadoras de serviços — mas cuidamos do prestador de serviço em cada fase da jornada. Também temos orgulho de apoiar quem está começando como MEI.</p>
+        <div><x-import component-from-global-scope="BMRContabilidadeDesignSystem_13c107.Button" href="#contato" size="sm" variant="secondary" hint-size="auto,34px">Falar sobre o meu caso</x-import></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="bagagem" style="background:var(--surface-inverse);color:var(--text-on-inverse)">
+    <div style="max-width:1120px;margin:0 auto;padding:96px 28px">
+      <x-import component-from-global-scope="BMRContabilidadeDesignSystem_13c107.SectionLabel" tone="inverse" hint-size="auto,14px">03 · Nossa bagagem</x-import>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:64px;margin-top:28px;align-items:start">
+        <h2 style="font-family:var(--font-display);font-weight:400;font-size:clamp(32px,3.4vw,46px);line-height:1.15;max-width:18ch;text-wrap:balance">Da auditoria à perícia, agora a serviço do seu negócio.</h2>
+        <p style="font-size:16px;line-height:var(--leading-normal);color:rgba(255,254,251,.72);text-wrap:pretty">Os mais de 17 anos de trajetória da fundadora Brienne Monnerat — auditoria externa em uma Big Four, contabilidade em multinacional de serviços e perícia contábil — formam a base técnica da BMR. Isso significa uma leitura mais profunda do seu negócio — não apenas registro contábil, mas análise, controle e visão estratégica aplicada ao seu dia a dia.</p>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:64px;border-top:1px solid var(--border-inverse)">
+        <div style="padding:26px 26px 0 0;border-right:1px solid var(--border-inverse)">
+          <div style="font-size:11px;letter-spacing:var(--tracking-label);text-transform:uppercase;color:rgba(255,254,251,.72)">auditoria externa</div>
+          <p style="font-family:var(--font-display);font-size:22px;margin-top:12px">Big Four</p>
+        </div>
+        <div style="padding:26px 26px 0 26px;border-right:1px solid var(--border-inverse)">
+          <div style="font-size:11px;letter-spacing:var(--tracking-label);text-transform:uppercase;color:rgba(255,254,251,.72)">contabilidade corporativa</div>
+          <p style="font-family:var(--font-display);font-size:22px;margin-top:12px">Multinacional de serviços</p>
+        </div>
+        <div style="padding:26px 0 0 26px">
+          <div style="font-size:11px;letter-spacing:var(--tracking-label);text-transform:uppercase;color:rgba(255,254,251,.72)">processos judiciais</div>
+          <p style="font-family:var(--font-display);font-size:22px;margin-top:12px">Perícia contábil</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="max-width:1120px;margin:0 auto;padding:96px 28px">
+    <div style="display:grid;grid-template-columns:.32fr .68fr;gap:64px">
+      <x-import component-from-global-scope="BMRContabilidadeDesignSystem_13c107.SectionLabel" hint-size="auto,14px">04 · Como trabalhamos</x-import>
+      <div style="display:flex;flex-direction:column">
+        <div style="display:grid;grid-template-columns:220px 1fr;gap:26px;padding:26px 0;border-top:1px solid var(--border-default)">
+          <h3 style="font-family:var(--font-display);font-weight:400;font-size:22px;color:var(--text-heading)">100% Digital</h3>
+          <p style="font-size:15px;line-height:var(--leading-normal)">Documentos, obrigações e comunicação em um único fluxo online.</p>
+        </div>
+        <div style="display:grid;grid-template-columns:220px 1fr;gap:26px;padding:26px 0;border-top:1px solid var(--border-default)">
+          <h3 style="font-family:var(--font-display);font-weight:400;font-size:22px;color:var(--text-heading)">Atendimento próximo</h3>
+          <p style="font-size:15px;line-height:var(--leading-normal)">Você fala com quem entende do seu negócio.</p>
+        </div>
+        <div style="display:grid;grid-template-columns:220px 1fr;gap:26px;padding:26px 0;border-top:1px solid var(--border-default);border-bottom:1px solid var(--border-default)">
+          <h3 style="font-family:var(--font-display);font-weight:400;font-size:22px;color:var(--text-heading)">Consultoria, não só rotina</h3>
+          <p style="font-size:15px;line-height:var(--leading-normal)">Acompanhamos o crescimento e orientamos os melhores caminhos para a sua empresa.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="escopo" style="background:var(--surface-support);border-top:1px solid var(--border-default);border-bottom:1px solid var(--border-default)">
+    <div style="max-width:1120px;margin:0 auto;padding:96px 28px">
+      <div style="display:grid;grid-template-columns:.32fr .68fr;gap:64px;margin-bottom:44px">
+        <x-import component-from-global-scope="BMRContabilidadeDesignSystem_13c107.SectionLabel" hint-size="auto,14px">05 · O que está incluído</x-import>
+        <h2 style="font-family:var(--font-display);font-weight:400;font-size:clamp(26px,2.8vw,36px);line-height:1.2;color:var(--text-heading);max-width:26ch;text-wrap:balance">O que a BMR entrega no mês a mês.</h2>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px">
+        <sc-for list="{{ escopo }}" as="item" hint-placeholder-count="6">
+          <div style="background:var(--surface-card);border:1px solid var(--border-default);border-radius:var(--radius-md);padding:26px">
+            <h3 style="font-size:15px;font-weight:600;color:var(--text-heading);margin:0 0 10px">{{ item.titulo }}</h3>
+            <p style="font-size:13px;line-height:var(--leading-normal);text-wrap:pretty">{{ item.texto }}</p>
+          </div>
+        </sc-for>
+      </div>
+    </div>
+  </section>
+
+  <section id="migracao" style="border-bottom:1px solid var(--border-default)">
+    <div style="max-width:1120px;margin:0 auto;padding:96px 28px">
+      <div style="display:grid;grid-template-columns:.32fr .68fr;gap:64px;margin-bottom:44px">
+        <x-import component-from-global-scope="BMRContabilidadeDesignSystem_13c107.SectionLabel" hint-size="auto,14px">06 · Migração</x-import>
+        <h2 style="font-family:var(--font-display);font-weight:400;font-size:clamp(26px,2.8vw,36px);line-height:1.2;color:var(--text-heading);max-width:26ch;text-wrap:balance">Trocar de contador não precisa dar trabalho. A BMR conduz a transição.</h2>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:16px">
+        <sc-for list="{{ passos }}" as="passo" hint-placeholder-count="4">
+          <div style="background:var(--surface-card);border:1px solid var(--border-default);border-radius:var(--radius-md);padding:26px">
+            <div style="font-family:var(--font-display);font-size:34px;color:var(--bmr-azul-vibrante);line-height:1">{{ passo.num }}</div>
+            <h3 style="font-size:15px;font-weight:600;color:var(--text-heading);margin:18px 0 8px">{{ passo.titulo }}</h3>
+            <p style="font-size:13px;line-height:var(--leading-normal)">{{ passo.texto }}</p>
+          </div>
+        </sc-for>
+      </div>
+      <p style="font-size:13px;color:var(--text-muted);margin-top:26px">Operação assumida em até 30 dias corridos · a empresa não para durante a transição</p>
+    </div>
+  </section>
+
+  <section id="depoimentos" style="background:var(--surface-support);border-bottom:1px solid var(--border-default)">
+    <div style="max-width:1120px;margin:0 auto;padding:96px 28px">
+      <div style="display:grid;grid-template-columns:.32fr .68fr;gap:64px;margin-bottom:44px">
+        <x-import component-from-global-scope="BMRContabilidadeDesignSystem_13c107.SectionLabel" hint-size="auto,14px">07 · Depoimentos</x-import>
+        <h2 style="font-family:var(--font-display);font-weight:400;font-size:clamp(26px,2.8vw,36px);line-height:1.2;color:var(--text-heading);max-width:26ch;text-wrap:balance">Quem já trocou a rotina fiscal por uma parceria.</h2>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px">
+        <sc-for list="{{ depoimentos }}" as="dep" hint-placeholder-count="3">
+          <div style="background:var(--surface-card);border:1px solid var(--border-default);border-radius:var(--radius-md);padding:26px;display:flex;flex-direction:column;gap:22px;justify-content:space-between">
+            <p style="font-family:var(--font-serif);font-size:15px;line-height:1.8;color:var(--text-heading);text-wrap:pretty">“{{ dep.texto }}”</p>
+            <div style="display:flex;flex-direction:column;gap:2px;padding-top:18px;border-top:1px solid var(--border-default)">
+              <span style="font-size:14px;font-weight:600;color:var(--text-heading)">{{ dep.nome }}</span>
+              <span style="font-size:12px;color:var(--text-caption)">{{ dep.cargo }}</span>
+            </div>
+          </div>
+        </sc-for>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" style="max-width:1120px;margin:0 auto;padding:96px 28px">
+    <div style="display:grid;grid-template-columns:.32fr .68fr;gap:64px">
+      <div>
+        <x-import component-from-global-scope="BMRContabilidadeDesignSystem_13c107.SectionLabel" hint-size="auto,14px">08 · Perguntas frequentes</x-import>
+      </div>
+      <div style="display:flex;flex-direction:column">
+        <sc-for list="{{ faqs }}" as="faq" hint-placeholder-count="4">
+          <div style="border-top:1px solid var(--border-default)">
+            <button onClick="{{ faq.toggle }}" style="width:100%;background:none;border:none;cursor:pointer;padding:22px 0;display:flex;justify-content:space-between;align-items:center;gap:26px;text-align:left;font-family:var(--font-sans)">
+              <span style="font-size:16px;font-weight:500;color:var(--text-heading)">{{ faq.pergunta }}</span>
+              <span style="font-size:18px;color:var(--text-caption);flex-shrink:0">{{ faq.sinal }}</span>
+            </button>
+            <sc-if value="{{ faq.open }}" hint-placeholder-val="{{ false }}">
+              <p style="font-size:15px;line-height:var(--leading-normal);padding:0 0 26px;max-width:60ch;text-wrap:pretty">{{ faq.resposta }}</p>
+            </sc-if>
+          </div>
+        </sc-for>
+        <div style="border-top:1px solid var(--border-default)"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="sobre" style="border-top:1px solid var(--border-default)">
+    <div style="max-width:1120px;margin:0 auto;padding:96px 28px;display:grid;grid-template-columns:.32fr .68fr;gap:64px;align-items:start">
+      <div>
+        <x-import component-from-global-scope="BMRContabilidadeDesignSystem_13c107.SectionLabel" hint-size="auto,14px">09 · Quem somos</x-import>
+        <img src="assets/brienne-monnerat.png" alt="Brienne Monnerat, fundadora da BMR Contabilidade" style="width:100%;max-width:300px;border-radius:var(--radius-md);border:1px solid var(--border-default);display:block;margin-top:28px">
+      </div>
+      <div style="display:flex;flex-direction:column;gap:22px">
+        <p style="font-family:var(--font-serif);font-size:19px;line-height:1.7;color:var(--text-heading);text-wrap:pretty">A BMR Contabilidade nasceu em janeiro de 2024, fundada por Brienne Monnerat — contadora com mais de 17 anos de trajetória em auditoria externa em uma Big Four, contabilidade em multinacional de serviços e perícia contábil em processos judiciais.</p>
+        <p style="font-size:16px;line-height:var(--leading-normal);text-wrap:pretty">Dessa bagagem nasceu um jeito diferente de fazer contabilidade: técnico como uma auditoria, próximo como uma parceria. Hoje, a BMR atende empresas prestadoras de serviços em todo o Brasil, com uma estrutura 100% digital, ágil e, acima de tudo, humana.</p>
+        <div style="display:flex;flex-direction:column;gap:4px;padding-top:22px;border-top:1px solid var(--border-default)">
+          <span style="font-family:var(--font-display);font-size:20px;color:var(--text-heading)">Brienne Monnerat</span>
+          <span style="font-size:12px;font-weight:600;letter-spacing:var(--tracking-label);text-transform:uppercase;color:var(--text-caption)">Fundadora · BMR Contabilidade</span>
+          <span style="font-size:12px;color:var(--text-muted)">CRC-RJ 123456/O-7 · BMR Contabilidade CRC-RJ 001234/O</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contato" style="background:var(--surface-inverse);color:var(--text-on-inverse)">
+    <div style="max-width:1120px;margin:0 auto;padding:96px 28px;display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start">
+      <div>
+        <x-import component-from-global-scope="BMRContabilidadeDesignSystem_13c107.SectionLabel" tone="inverse" hint-size="auto,14px">10 · Fale com a BMR</x-import>
+        <h2 style="font-family:var(--font-display);font-weight:400;font-size:clamp(30px,3.2vw,42px);line-height:1.15;margin:26px 0 22px;max-width:22ch;text-wrap:balance">Sua empresa de serviço merece uma contabilidade que entende o que ela faz.</h2>
+        <p style="font-size:16px;line-height:var(--leading-normal);color:rgba(255,254,251,.72);max-width:46ch;text-wrap:pretty">Fale com a BMR e descubra como sair do “apagar incêndio fiscal” para uma gestão contábil estratégica.</p>
+        <p style="font-size:14px;line-height:var(--leading-normal);color:rgba(255,254,251,.72);max-width:46ch;margin-top:18px;padding-top:18px;border-top:1px solid var(--border-inverse)">O primeiro passo é um diagnóstico do regime tributário da sua empresa — 30 minutos, online e sem custo.</p>
+        <div style="margin-top:36px">
+          <x-import component-from-global-scope="BMRContabilidadeDesignSystem_13c107.Button" href="{{ whatsappHref }}" size="lg" variant="inverse" hint-size="auto,46px">Falar no WhatsApp</x-import>
+        </div>
+        <p style="font-weight:500;font-size:11px;text-transform:uppercase;letter-spacing:var(--tracking-descritor);margin-top:56px">Digital · Ágil · Humana</p>
+      </div>
+      <div style="background:var(--surface-card);border-radius:var(--radius-lg);padding:26px;color:var(--text-body)">
+        <sc-if value="{{ sent }}" hint-placeholder-val="{{ false }}">
+          <div style="display:flex;flex-direction:column;gap:14px;padding:18px 0">
+            <div style="font-family:var(--font-display);font-size:24px;color:var(--text-heading)">Mensagem registrada.</div>
+            <p style="font-size:15px;line-height:var(--leading-normal)">A BMR retorna o contato em até um dia útil, pelo canal informado.</p>
+          </div>
+        </sc-if>
+        <sc-if value="{{ notSent }}" hint-placeholder-val="{{ true }}">
+          <form onSubmit="{{ submit }}" style="display:flex;flex-direction:column;gap:18px">
+            <x-import component-from-global-scope="BMRContabilidadeDesignSystem_13c107.Field" label="Nome" html-for="nome" hint-size="100%,64px">
+              <x-import component-from-global-scope="BMRContabilidadeDesignSystem_13c107.Input" id="nome" name="nome" placeholder="Como podemos te chamar" hint-size="100%,42px"></x-import>
+            </x-import>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px">
+              <x-import component-from-global-scope="BMRContabilidadeDesignSystem_13c107.Field" label="E-mail" html-for="email" hint-size="100%,64px">
+                <x-import component-from-global-scope="BMRContabilidadeDesignSystem_13c107.Input" id="email" name="email" type="email" placeholder="nome@empresa.com.br" hint-size="100%,42px"></x-import>
+              </x-import>
+              <x-import component-from-global-scope="BMRContabilidadeDesignSystem_13c107.Field" label="Empresa" html-for="empresa" hint-size="100%,64px">
+                <x-import component-from-global-scope="BMRContabilidadeDesignSystem_13c107.Input" id="empresa" name="empresa" placeholder="Razão social ou nome fantasia" hint-size="100%,42px"></x-import>
+              </x-import>
+            </div>
+            <x-import component-from-global-scope="BMRContabilidadeDesignSystem_13c107.Field" label="Atividade" html-for="atividade" hint="Ajuda a direcionar a leitura tributária do seu caso." hint-size="100%,80px">
+              <x-import component-from-global-scope="BMRContabilidadeDesignSystem_13c107.Input" id="atividade" name="atividade" placeholder="Academia, clínica, agência, consultoria, MEI..." hint-size="100%,42px"></x-import>
+            </x-import>
+            <x-import component-from-global-scope="BMRContabilidadeDesignSystem_13c107.Field" label="Mensagem" html-for="mensagem" hint-size="100%,120px">
+              <x-import component-from-global-scope="BMRContabilidadeDesignSystem_13c107.Textarea" id="mensagem" name="mensagem" rows="4" placeholder="Situação atual e o que você precisa resolver" hint-size="100%,96px"></x-import>
+            </x-import>
+            <x-import component-from-global-scope="BMRContabilidadeDesignSystem_13c107.Button" type="submit" size="lg" full-width="{{ true }}" hint-size="100%,46px">Agendar diagnóstico gratuito</x-import>
+          </form>
+        </sc-if>
+      </div>
+    </div>
+  </section>
+
+  <footer style="border-top:1px solid var(--border-default)">
+    <div style="max-width:1120px;margin:0 auto;padding:44px 28px;display:flex;align-items:center;justify-content:space-between;gap:32px">
+      <x-import component-from-global-scope="BMRContabilidadeDesignSystem_13c107.Logo" lockup="horizontal" color="azul" height="26px" hint-size="140px,26px"></x-import>
+      <div style="font-size:12px;color:var(--text-caption)">BMR Contabilidade · escritório contábil 100% digital · atendimento em todo o Brasil</div>
+    </div>
+  </footer>
+
+</div>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:1440},&quot;whatsappNumber&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Contato&quot;}}">
+class Component extends DCLogic {
+  state = { sent: false, faqOpen: 0 };
+  segmentoData = [
+    { num: 'Academias', nome: 'Academias', dor: 'Folha, pró-labore e retenções de quem opera com equipe. Leitura do anexo III e do fator R para não pagar Simples a mais.' },
+    { num: 'Clínicas', nome: 'Clínicas', dor: 'ISS, retenções na fonte e a fronteira entre pessoa física e jurídica. Regime tributário calculado por competência, não por hábito.' },
+    { num: 'Imobiliárias', nome: 'Imobiliárias', dor: 'Comissões, repasses e receitas de intermediação. Segregação correta de receita para não inflar a base de cálculo.' },
+    { num: 'Agências', nome: 'Agências', dor: 'Reembolso de mídia não é faturamento. Estrutura contábil que separa verba de cliente da receita própria.' },
+    { num: 'Consultorias', nome: 'Consultorias', dor: 'Fator R, pró-labore e a conta entre anexo III e anexo V. Planejamento que muda o imposto sem mudar o negócio.' }
+  ];
+  escopoData = [
+    { titulo: 'Contabilidade completa', texto: 'Escrituração, balanços e demonstrações apuradas por competência.' },
+    { titulo: 'Folha e pró-labore', texto: 'Admissões, férias, rescisões, encargos e eSocial.' },
+    { titulo: 'Obrigações fiscais', texto: 'DAS, DCTFWeb, FGTS e declarações acessórias, sempre no prazo.' },
+    { titulo: 'Atendimento direto', texto: 'Canal no WhatsApp com quem entende do seu negócio. Resposta em até 1 dia útil.' },
+    { titulo: 'Tudo em um fluxo online', texto: 'Documentos, guias e comunicação em uma única plataforma digital.' },
+    { titulo: 'Revisão tributária anual', texto: 'Conferência de regime e enquadramento — anexo, fator R e comparação com o presumido.' }
+  ];
+  passoData = [
+    { num: '01', titulo: 'Diagnóstico', texto: 'Leitura da situação fiscal, societária e tributária atual da empresa.' },
+    { num: '02', titulo: 'Comunicação', texto: 'A BMR solicita documentos e informações ao contador anterior.' },
+    { num: '03', titulo: 'Transição', texto: 'Conferência de saldos, obrigações em aberto e certidões.' },
+    { num: '04', titulo: 'Operação', texto: 'Rotina contábil 100% digital, em um único fluxo online.' }
+  ];
+  depoimentoData = [
+    { nome: 'Nome do cliente', cargo: 'Sócia · academia — placeholder', texto: 'Depoimento a substituir: como era a contabilidade antes, o que mudou com a BMR e um resultado concreto (prazo, imposto, clareza dos números).' },
+    { nome: 'Nome do cliente', cargo: 'Diretor · agência — placeholder', texto: 'Depoimento a substituir: a dor específica do segmento (reembolso de mídia, retenções) e como o atendimento resolveu no dia a dia.' },
+    { nome: 'Nome do cliente', cargo: 'Sócio · consultoria — placeholder', texto: 'Depoimento a substituir: a experiência de migração de contador e o acompanhamento consultivo desde então.' }
+  ];
+  faqData = [
+    { pergunta: 'A BMR atende em todo o Brasil?', resposta: 'Sim. A estrutura é 100% digital: documentos, obrigações e comunicação circulam em um único fluxo online, independente da cidade da empresa.' },
+    { pergunta: 'Trocar de contador dá trabalho?', resposta: 'A migração é conduzida pela BMR em quatro passos: diagnóstico, comunicação com o contador anterior, conferência de saldos e obrigações, e início da operação. A empresa não para durante a transição.' },
+    { pergunta: 'Qual o regime tributário certo para prestador de serviço?', resposta: 'Depende de atividade, faturamento e folha de pagamento. Para serviços, a conta costuma envolver os anexos III e V do Simples Nacional, o fator R e a comparação com o Lucro Presumido — análise feita caso a caso, por competência.' },
+    { pergunta: 'A BMR atende MEI?', resposta: 'Também temos orgulho de apoiar quem está começando como MEI. Muitas vezes é a porta de entrada de um prestador de serviços que, ao crescer, permanece na BMR.' }
+  ];
+  renderVals() {
+    const num = this.props.whatsappNumber ?? '';
+    return {
+      whatsappHref: num ? 'https://wa.me/' + num.replace(/\D/g, '') : '#contato',
+      segmentos: this.segmentoData.map((s, i) => ({ ...s, num: '0' + (i + 1) })),
+      passos: this.passoData,
+      escopo: this.escopoData,
+      depoimentos: this.depoimentoData,
+      faqs: this.faqData.map((f, i) => ({
+        ...f,
+        open: this.state.faqOpen === i,
+        sinal: this.state.faqOpen === i ? '−' : '+',
+        toggle: () => this.setState(st => ({ faqOpen: st.faqOpen === i ? -1 : i }))
+      })),
+      sent: this.state.sent,
+      notSent: !this.state.sent,
+      submit: (e) => { e.preventDefault(); this.setState({ sent: true }); }
+    };
+  }
+}
+
+</script>
+</body>
+</html>

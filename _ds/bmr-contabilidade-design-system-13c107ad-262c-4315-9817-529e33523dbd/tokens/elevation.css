@@ -1,0 +1,13 @@
+:root{
+/* O bundle BMR não usa sombras: superfícies são definidas por borda de 1px.
+   Os tokens abaixo existem só para camadas flutuantes (dialog, dropdown). */
+--shadow-none:none;
+--shadow-overlay:0 12px 32px rgba(31,58,147,.12);
+--shadow-dialog:0 24px 64px rgba(31,58,147,.16);
+--scrim:rgba(74,74,74,.42);
+
+--motion-fast:120ms; /* @kind other */
+--motion-base:180ms; /* @kind other */
+--motion-slow:280ms; /* @kind other */
+--easing-standard:cubic-bezier(.4,0,.2,1); /* @kind other */
+}
