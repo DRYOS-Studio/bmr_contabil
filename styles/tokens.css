@@ -1,0 +1,127 @@
+/* ============================================================
+   GERADO de _ds/bmr-contabilidade-design-system-13c107ad-262c-4315-9817-529e33523dbd/tokens
+   Não editar à mão. Para regenerar, ver README.md.
+   ============================================================ */
+
+/* --- colors.css --- */
+:root{
+/* base — valores exatos do bundle BMR */
+--bmr-azul-institucional:#1F3A93;
+--bmr-azul-vibrante:#007BFF;
+--bmr-branco-quente:#FFFEFB;
+--bmr-creme:#FFF5E0;
+--bmr-cinza-texto:#4A4A4A;
+--bmr-cinza-borda:#EAE6DC;
+--bmr-cinza-legenda:#A9A29B;
+--bmr-cinza-apoio:#9C958D;
+--bmr-branco:#FFFFFF;
+
+/* aliases semânticos */
+--surface-page:var(--bmr-branco-quente);
+--surface-card:var(--bmr-branco);
+--surface-support:var(--bmr-creme);
+--surface-inverse:var(--bmr-azul-institucional);
+--surface-muted:#F6F3EC;
+
+--text-body:var(--bmr-cinza-texto);
+--text-heading:var(--bmr-azul-institucional);
+--text-muted:var(--bmr-cinza-apoio);
+--text-caption:var(--bmr-cinza-legenda);
+--text-on-inverse:var(--bmr-branco-quente);
+--text-accent:var(--bmr-azul-vibrante);
+
+--border-default:var(--bmr-cinza-borda);
+--border-strong:#D9D3C6;
+--border-inverse:rgba(255,254,251,.28);
+
+--action-primary:var(--bmr-azul-institucional);
+--action-primary-hover:#182F78;
+--action-primary-active:#132560;
+--action-accent:var(--bmr-azul-vibrante);
+--action-accent-hover:#0069DB;
+--focus-ring:rgba(31,58,147,.32);
+
+--state-success:#2E7D52;
+--state-warning:#B4801F;
+--state-danger:#A83232;
+--state-info:var(--bmr-azul-vibrante);
+--state-success-surface:#EEF6F1;
+--state-warning-surface:#FBF3E2;
+--state-danger-surface:#F9EDED;
+--state-info-surface:#EAF3FF;
+}
+
+/* --- typography.css --- */
+:root{
+--font-display:'Gilda Display',Georgia,serif;
+--font-serif:'Libre Baskerville',Georgia,serif;
+--font-sans:'Poppins',system-ui,sans-serif;
+
+--text-display:clamp(38px,4vw,64px);
+--text-h1:38px;
+--text-h2:28px;
+--text-h3:20px;
+--text-lead:17px;
+--text-body-size:15px;
+--text-sm:13px;
+--text-xs:11px;
+--text-label:10px;
+
+--leading-tight:1.15;
+--leading-snug:1.35;
+--leading-normal:1.7;
+
+--weight-regular:400;
+--weight-medium:500;
+--weight-semibold:600;
+--weight-bold:700;
+
+/* descritor da marca: Poppins Medium, caixa alta, tracking .22em */
+--tracking-descritor:.22em;
+--tracking-label:.2em;
+--tracking-heading:.1em;
+--tracking-none:0;
+}
+
+/* --- spacing.css --- */
+:root{
+--space-1:4px;
+--space-2:8px;
+--space-3:12px;
+--space-4:14px;
+--space-5:18px;
+--space-6:20px;
+--space-7:26px;
+--space-8:28px;
+--space-9:30px;
+--space-10:40px;
+--space-12:56px;
+--space-16:80px;
+
+--radius-sm:2px;
+--radius-md:4px;
+--radius-lg:8px;
+--radius-pill:999px;
+
+--border-width:1px;
+--card-padding:26px;
+--grid-gap:16px;
+--page-padding:28px;
+--container-max:1120px;
+}
+
+/* --- elevation.css --- */
+:root{
+/* O bundle BMR não usa sombras: superfícies são definidas por borda de 1px.
+   Os tokens abaixo existem só para camadas flutuantes (dialog, dropdown). */
+--shadow-none:none;
+--shadow-overlay:0 12px 32px rgba(31,58,147,.12);
+--shadow-dialog:0 24px 64px rgba(31,58,147,.16);
+--scrim:rgba(74,74,74,.42);
+
+--motion-fast:120ms; /* @kind other */
+--motion-base:180ms; /* @kind other */
+--motion-slow:280ms; /* @kind other */
+--easing-standard:cubic-bezier(.4,0,.2,1); /* @kind other */
+}
+

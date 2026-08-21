@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+# fontes de design (canvas, design system, material bruto) — não indexar
+Disallow: /_ds/
+Disallow: /uploads/
+Disallow: /*.dc.html
